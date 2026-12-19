@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/govpulse-x402",
+  "description": "Zero-key USASpending.gov federal contracts, SAM UEI contractor dossiers & Federal Register rules MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/govpulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gov.psyverse.fun/mcp"
+    }
+  ]
+}

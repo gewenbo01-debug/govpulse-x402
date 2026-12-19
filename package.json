@@ -1,0 +1,28 @@
+{
+  "name": "govpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key US Federal Contract Awards (USASpending.gov v2), SAM UEI Contractor Dossiers & Federal Register Regulatory Radar API via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "govpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "usaspending",
+    "federal-contracts",
+    "govcon",
+    "federal-register",
+    "uei",
+    "procurement",
+    "regulations",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
