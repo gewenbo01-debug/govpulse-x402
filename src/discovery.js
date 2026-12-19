@@ -186,10 +186,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           operationId: "searchFederalContracts",
           summary: "Paid USASpending.gov v2 federal contracts & NAICS award search ($0.003 Base USDC)",
           "x-payment-info": {
-            price: "0.003",
-            currency: "USDC",
-            network: "eip155:8453",
-            payTo: PAY_TO_ADDRESS,
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.003", currency: "USD" },
           },
           parameters: [
             { name: "keyword", in: "query", schema: { type: "string", default: DEFAULT_KEYWORD } },
@@ -209,10 +207,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           operationId: "lookupContractorDossier",
           summary: "Paid SAM UEI & USASpending.gov contractor dossier ($0.003 Base USDC)",
           "x-payment-info": {
-            price: "0.003",
-            currency: "USDC",
-            network: "eip155:8453",
-            payTo: PAY_TO_ADDRESS,
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.003", currency: "USD" },
           },
           parameters: [
             { name: "uei", in: "query", schema: { type: "string", default: DEFAULT_UEI } },
@@ -230,10 +226,8 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           operationId: "searchFederalRegisterRules",
           summary: "Paid Federal Register v1 rules, proposed rules & comment deadlines ($0.002 Base USDC)",
           "x-payment-info": {
-            price: "0.002",
-            currency: "USDC",
-            network: "eip155:8453",
-            payTo: PAY_TO_ADDRESS,
+            protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
+            price: { mode: "fixed", amount: "0.002", currency: "USD" },
           },
           parameters: [
             { name: "query", in: "query", schema: { type: "string", default: DEFAULT_RULE_QUERY } },
