@@ -1,5 +1,7 @@
 # GovPulse x402 — US Federal Contracts, Contractor UEI & Regulatory Radar
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-govpulse-x402-58df9afc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-govpulse-x402-58df9afc)
+
 Zero-API-key US federal procurement & regulatory intelligence API powered by **USASpending.gov v2** ($6T+/yr awards & SAM UEI corporate hierarchies) and **Federal Register v1** (Rules, Proposed Rules, Executive Orders & open public comment deadlines), billed per request via **x402 Base USDC** (`$0.002–$0.003`) + Streamable HTTP & stdio **MCP**.
 
 ## Links
